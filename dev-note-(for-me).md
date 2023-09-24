@@ -1,4 +1,5 @@
-- Create 3 classes: Source, LeftString, RightString.
+- Create ~~3~~2 classes: ~~Source, ~~LeftString, RightString.
+  - Source will be a primitive string. If I want to add property or method, I will overload Execute method which is described later. 
 - LeftString and RightString will inherit same interface.
 - LeftString and RightString will have SearchDirection property. (~~I have to check dictionary later whether it is a correct English.~~ Some websites written in English uses such expression.)
 - StringExtractor will be a static class which have a Execute method. Parameters are Source, FirstString, SecondString. (I have to reconsider the naming of them. How about FirstSearch and SecondSearch?) 
