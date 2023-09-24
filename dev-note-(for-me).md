@@ -1,4 +1,4 @@
 - Create 3 classes: Source, LeftString, RightString.
 - LeftString and RightString will inherit same interface.
-- LeftString and RightString will have SearchDirection property. (~~I have to check dictionary later whether it is a correct English.~~ done.)
+- LeftString and RightString will have SearchDirection property. (~~I have to ~~ check dictionary later whether it is a correct English.~~ done.)
 - StringExtractor will be a static class which have a Execute method. Parameters are Source, FirstString, SecondString. (I have to reconsider the naming of them.) 
