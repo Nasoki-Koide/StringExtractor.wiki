@@ -4,3 +4,4 @@
 - LeftString and RightString will have SearchDirection property. (~~I have to check dictionary later whether it is a correct English.~~ Some websites written in English uses such expression.)
 - StringExtractor will be a static class which have a Execute method. Parameters are Source, FirstString, SecondString. (I have to reconsider the naming of them. How about FirstSearch and SecondSearch?) 
 - Execute method should return some class instead of simple string. For future extend.
+- Q.Is it possible to use callback to find index?<br>A.It is difficult. For example, if you create a callback which wraps string.IndexOf method, you must have a good idea to assign the startIndex dynamically.
